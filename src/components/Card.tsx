@@ -11,7 +11,7 @@ export function Card({ variant = 'default', className, children }: CardProps) {
   return (
     <div
       className={clsx(
-        'bg-surface rounded-lg border',
+        'bg-surface rounded-lg border dark:bg-dark-surface dark:border-gray-600',
         {
           'shadow-card': variant === 'elevated',
         },
