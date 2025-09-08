@@ -1,4 +1,3 @@
-import React from 'react'
 import { Check, Sparkles, Crown, Users } from 'lucide-react'
 import { Card, CardHeader, CardContent } from '../components/Card'
 import { Button } from '../components/Button'

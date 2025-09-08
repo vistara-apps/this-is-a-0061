@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { PenTool, Sparkles, Edit3, Save, Share2, RotateCcw } from 'lucide-react'
 import { Card, CardHeader, CardContent } from '../components/Card'
 import { Button } from '../components/Button'
@@ -39,8 +39,8 @@ export function Drafting() {
     }
   ])
 
-  const handleGenerate = async (input: string, contentType: string): Promise<string[]> => {
-    return await generateContentDraft(input, contentType)
+  const handleGenerate = async (input: string, type?: string): Promise<string[]> => {
+    return await generateContentDraft(input, type || 'social')
   }
 
   const handleSelectDraft = (content: string) => {
