@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { Calendar, Clock, Plus, ChevronLeft, ChevronRight, Trash2 } from 'lucide-react'
 import { Card, CardHeader, CardContent } from '../components/Card'
 import { Button } from '../components/Button'
@@ -14,7 +14,7 @@ interface ScheduledPost {
 
 export function Scheduler() {
   const [currentDate, setCurrentDate] = useState(new Date())
-  const [scheduledPosts, setScheduledPosts] = useState<ScheduledPost[]>([
+  const [scheduledPosts] = useState<ScheduledPost[]>([
     {
       id: '1',
       title: 'Weekly Newsletter: Tech Trends',

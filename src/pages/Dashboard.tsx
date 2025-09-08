@@ -1,4 +1,3 @@
-import React from 'react'
 import { Link } from 'react-router-dom'
 import { 
   Lightbulb, 
@@ -7,8 +6,7 @@ import {
   TrendingUp, 
   FileText, 
   Clock,
-  Plus,
-  Sparkles
+  Plus
 } from 'lucide-react'
 import { Card, CardHeader, CardContent } from '../components/Card'
 import { Button } from '../components/Button'

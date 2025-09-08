@@ -11,7 +11,7 @@ import {
   User
 } from 'lucide-react'
 import { Button } from './Button'
-import { Card } from './Card'
+
 import { DarkModeToggle } from './DarkModeToggle'
 
 interface AppShellProps {
