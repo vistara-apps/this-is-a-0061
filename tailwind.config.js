@@ -4,6 +4,7 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
+  darkMode: 'class',
   theme: {
     extend: {
       colors: {
@@ -13,6 +14,11 @@ export default {
         surface: 'hsl(0, 0%, 100%)',
         'text-primary': 'hsl(210, 30%, 15%)',
         'text-secondary': 'hsl(210, 30%, 45%)',
+        // Dark mode colors
+        'dark-bg': 'hsl(210, 30%, 8%)',
+        'dark-surface': 'hsl(210, 30%, 12%)',
+        'dark-text-primary': 'hsl(210, 30%, 95%)',
+        'dark-text-secondary': 'hsl(210, 30%, 65%)',
       },
       borderRadius: {
         'sm': '6px',
