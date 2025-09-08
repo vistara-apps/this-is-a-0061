@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { Lightbulb, Sparkles, Plus, BookOpen, Share2 } from 'lucide-react'
 import { Card, CardHeader, CardContent } from '../components/Card'
 import { Button } from '../components/Button'
@@ -35,8 +35,8 @@ export function Ideation() {
     }
   ])
 
-  const handleGenerate = async (input: string, contentType: string): Promise<string[]> => {
-    return await generateContentIdeas(input, contentType)
+  const handleGenerate = async (input: string, contentType?: string): Promise<string[]> => {
+    return await generateContentIdeas(input, contentType || 'social')
   }
 
   const handleSelectIdea = (idea: string) => {
