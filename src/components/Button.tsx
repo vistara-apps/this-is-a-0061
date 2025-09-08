@@ -22,8 +22,8 @@ export function Button({
           // Variants
           'bg-primary text-white hover:bg-primary/90 shadow-sm': variant === 'primary',
           'bg-accent text-white hover:bg-accent/90 shadow-sm': variant === 'secondary',
-          'border border-gray-300 bg-surface hover:bg-bg text-text-primary': variant === 'outline',
-          'hover:bg-bg text-text-secondary hover:text-text-primary': variant === 'ghost',
+          'border border-gray-300 dark:border-gray-600 bg-surface dark:bg-dark-surface hover:bg-bg dark:hover:bg-dark-bg text-text-primary dark:text-dark-text-primary': variant === 'outline',
+          'hover:bg-bg dark:hover:bg-dark-bg text-text-secondary dark:text-dark-text-secondary hover:text-text-primary dark:hover:text-dark-text-primary': variant === 'ghost',
           
           // Sizes
           'h-8 px-3 text-sm rounded-md': size === 'sm',

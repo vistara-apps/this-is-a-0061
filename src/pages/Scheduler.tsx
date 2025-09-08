@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { Calendar, Clock, Plus, ChevronLeft, ChevronRight, Trash2 } from 'lucide-react'
 import { Card, CardHeader, CardContent } from '../components/Card'
 import { Button } from '../components/Button'
@@ -83,6 +83,10 @@ export function Scheduler() {
       }
       return newDate
     })
+  }
+
+  const deletePost = (postId: string) => {
+    setScheduledPosts(prev => prev.filter(post => post.id !== postId))
   }
 
   const getPlatformColor = (platform: string) => {
@@ -226,7 +230,12 @@ export function Scheduler() {
                         <h4 className="font-medium text-text-primary text-sm line-clamp-2">
                           {post.title}
                         </h4>
-                        <Button variant="ghost" size="sm" className="text-red-500 hover:text-red-700">
+                        <Button 
+                          variant="ghost" 
+                          size="sm" 
+                          className="text-red-500 hover:text-red-700"
+                          onClick={() => deletePost(post.id)}
+                        >
                           <Trash2 className="w-3 h-3" />
                         </Button>
                       </div>

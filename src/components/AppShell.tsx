@@ -11,7 +11,7 @@ import {
   User
 } from 'lucide-react'
 import { Button } from './Button'
-import { Card } from './Card'
+import { ThemeToggle } from './ThemeToggle'
 
 interface AppShellProps {
   children: React.ReactNode
@@ -31,9 +31,9 @@ export function AppShell({ children }: AppShellProps) {
   const isActive = (href: string) => location.pathname === href
 
   return (
-    <div className="min-h-screen bg-bg">
+    <div className="min-h-screen bg-bg dark:bg-dark-bg transition-colors">
       {/* Header */}
-      <header className="border-b border-surface bg-surface/80 backdrop-blur-sm sticky top-0 z-40">
+      <header className="border-b border-surface dark:border-dark-surface bg-surface/80 dark:bg-dark-surface/80 backdrop-blur-sm sticky top-0 z-40">
         <div className="container-app">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
@@ -41,7 +41,7 @@ export function AppShell({ children }: AppShellProps) {
               <div className="w-8 h-8 bg-gradient-to-br from-primary to-accent rounded-md flex items-center justify-center">
                 <Sparkles className="w-5 h-5 text-white" />
               </div>
-              <span className="text-heading1 text-text-primary">ContentSpark</span>
+              <span className="text-heading1 text-text-primary dark:text-dark-text-primary">ContentSpark</span>
             </Link>
 
             {/* Desktop Navigation */}
@@ -55,7 +55,7 @@ export function AppShell({ children }: AppShellProps) {
                     className={`flex items-center space-x-2 px-3 py-2 rounded-md text-sm font-medium transition-colors ${
                       isActive(item.href)
                         ? 'bg-primary/10 text-primary'
-                        : 'text-text-secondary hover:text-text-primary hover:bg-surface'
+                        : 'text-text-secondary dark:text-dark-text-secondary hover:text-text-primary dark:hover:text-dark-text-primary hover:bg-surface dark:hover:bg-dark-surface'
                     }`}
                   >
                     <Icon className="w-4 h-4" />
@@ -71,6 +71,7 @@ export function AppShell({ children }: AppShellProps) {
                 <Crown className="w-4 h-4 mr-2" />
                 Upgrade
               </Button>
+              <ThemeToggle />
               <Button variant="ghost" size="sm">
                 <User className="w-4 h-4" />
               </Button>
@@ -90,7 +91,7 @@ export function AppShell({ children }: AppShellProps) {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <div className="md:hidden border-t bg-surface">
+          <div className="md:hidden border-t bg-surface dark:bg-dark-surface">
             <div className="container-app py-2">
               <nav className="space-y-1">
                 {navigation.map((item) => {
@@ -102,7 +103,7 @@ export function AppShell({ children }: AppShellProps) {
                       className={`flex items-center space-x-3 px-3 py-2 rounded-md text-sm font-medium transition-colors ${
                         isActive(item.href)
                           ? 'bg-primary/10 text-primary'
-                          : 'text-text-secondary hover:text-text-primary hover:bg-bg'
+                          : 'text-text-secondary dark:text-dark-text-secondary hover:text-text-primary dark:hover:text-dark-text-primary hover:bg-bg dark:hover:bg-dark-bg'
                       }`}
                       onClick={() => setIsMobileMenuOpen(false)}
                     >

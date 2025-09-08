@@ -28,4 +28,13 @@
   .text-body {
     @apply text-base font-normal leading-7;
   }
+  
+  /* Dark mode text utilities */
+  .text-primary-themed {
+    @apply text-text-primary dark:text-dark-text-primary;
+  }
+  
+  .text-secondary-themed {
+    @apply text-text-secondary dark:text-dark-text-secondary;
+  }
 }

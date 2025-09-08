@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { X, Sparkles, Loader2 } from 'lucide-react'
 import { Button } from './Button'
 import { Input, Textarea } from './Input'
